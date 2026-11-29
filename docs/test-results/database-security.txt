@@ -1,0 +1,13 @@
+
+ RUN  v3.2.7 /home/claude/offertrust
+
+ ✓ |db| tests/db/fraud.test.ts (12 tests) 456ms
+ ✓ |db| tests/db/consent.test.ts (10 tests) 308ms
+ ✓ |db| tests/db/documents.test.ts (13 tests) 282ms
+ ✓ |db| tests/db/access-control.test.ts (19 tests) 245ms
+
+ Test Files  4 passed (4)
+      Tests  54 passed (54)
+   Start at  14:54:20
+   Duration  2.25s (transform 147ms, setup 0ms, collect 206ms, tests 1.29s, environment 0ms, prepare 88ms)
+

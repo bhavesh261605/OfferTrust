@@ -1,0 +1,25 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [public] › tests/e2e/public.spec.ts:15:5 › public pages @public › / renders and has no WCAG 2.2 AA violations @public (1.1s)
+  ✓   2 [public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /login renders and has no WCAG 2.2 AA violations @public (1.0s)
+  ✓   3 [public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /signup renders and has no WCAG 2.2 AA violations @public (941ms)
+  ✓   4 [public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /forgot-password renders and has no WCAG 2.2 AA violations @public (927ms)
+  ✓   5 [public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /verify renders and has no WCAG 2.2 AA violations @public (894ms)
+  ✓   6 [public] › tests/e2e/public.spec.ts:23:3 › public pages @public › skip link moves keyboard focus to the main content @public (505ms)
+  ✓   7 [public] › tests/e2e/public.spec.ts:32:3 › public pages @public › sign-up form reports validation errors accessibly @public (524ms)
+  ✓   8 [public] › tests/e2e/public.spec.ts:42:3 › public pages @public › security headers and a nonce-based CSP are sent @public (39ms)
+  ✓   9 [public] › tests/e2e/public.spec.ts:52:3 › public pages @public › unauthenticated API access is rejected @public (76ms)
+  ✓  10 [public] › tests/e2e/public.spec.ts:59:3 › public pages @public › confirmation lookup form validates the code format @public (457ms)
+  ✓  11 [mobile-public] › tests/e2e/public.spec.ts:15:5 › public pages @public › / renders and has no WCAG 2.2 AA violations @public (1.1s)
+  ✓  12 [mobile-public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /login renders and has no WCAG 2.2 AA violations @public (938ms)
+  ✓  13 [mobile-public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /signup renders and has no WCAG 2.2 AA violations @public (980ms)
+  ✓  14 [mobile-public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /forgot-password renders and has no WCAG 2.2 AA violations @public (929ms)
+  ✓  15 [mobile-public] › tests/e2e/public.spec.ts:15:5 › public pages @public › /verify renders and has no WCAG 2.2 AA violations @public (896ms)
+  ✓  16 [mobile-public] › tests/e2e/public.spec.ts:23:3 › public pages @public › skip link moves keyboard focus to the main content @public (558ms)
+  ✓  17 [mobile-public] › tests/e2e/public.spec.ts:32:3 › public pages @public › sign-up form reports validation errors accessibly @public (612ms)
+  ✓  18 [mobile-public] › tests/e2e/public.spec.ts:42:3 › public pages @public › security headers and a nonce-based CSP are sent @public (33ms)
+  ✓  19 [mobile-public] › tests/e2e/public.spec.ts:52:3 › public pages @public › unauthenticated API access is rejected @public (27ms)
+  ✓  20 [mobile-public] › tests/e2e/public.spec.ts:59:3 › public pages @public › confirmation lookup form validates the code format @public (439ms)
+
+  20 passed (14.6s)

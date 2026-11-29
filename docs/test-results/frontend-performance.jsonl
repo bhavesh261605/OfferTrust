@@ -1,0 +1,4 @@
+{"path":"/","jsKiBUncompressed":491,"cssKiB":37,"failedRequests":0,"domContentLoadedMs":210,"firstContentfulPaintMs":252,"networkIdleMs":941}
+{"path":"/login","jsKiBUncompressed":687,"cssKiB":37,"failedRequests":0,"domContentLoadedMs":159,"firstContentfulPaintMs":172,"networkIdleMs":869}
+{"path":"/signup","jsKiBUncompressed":687,"cssKiB":37,"failedRequests":0,"domContentLoadedMs":157,"firstContentfulPaintMs":136,"networkIdleMs":814}
+{"path":"/verify","jsKiBUncompressed":491,"cssKiB":37,"failedRequests":0,"domContentLoadedMs":84,"firstContentfulPaintMs":180,"networkIdleMs":778}

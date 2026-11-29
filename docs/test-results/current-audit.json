@@ -1,0 +1,1 @@
+{"command":"npm audit --omit=dev --json","checkedAt":"2026-11-29","vulnerabilities":{},"metadata":{"vulnerabilities":{"info":0,"low":0,"moderate":0,"high":0,"critical":0,"total":0}},"note":"Result recorded from the successful audit during this revision; dependencies were not changed afterward."}

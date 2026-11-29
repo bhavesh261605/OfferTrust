@@ -1,0 +1,15 @@
+{
+  "provider": "vercel",
+  "projectId": "prj_secPoTJEhf48PXR2crX7BKIu0hZI",
+  "teamId": "team_D7CuUKZA7cSng6gC16ULluUZ",
+  "deploymentId": "dpl_AyaxsbgpFtB9Wwe6V6oWhLNcjt2E",
+  "url": "https://offertrust-phi.vercel.app",
+  "target": "production",
+  "status": "READY",
+  "supabaseConnected": false,
+  "githubRepository": "https://github.com/bhavesh261605/OfferTrust",
+  "source": "outputs/OfferTrust",
+  "note": "All 11 schema migrations applied (10 and 11 in one transaction). Production server key and Auth dashboard configuration pending. Existing Vercel project retained; authenticated end-to-end validation pending.",
+  "supabaseProjectId": "acjfgpfatholxrtcntbn",
+  "supabaseProvisioned": true
+}

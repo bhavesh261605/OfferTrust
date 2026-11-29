@@ -1,0 +1,70 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 34ms
+- Experiments (use with caution):
+  · serverActions
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1922ms
+  Running TypeScript ...
+  Finished TypeScript in 3.1s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/35) ...
+  Generating static pages using 1 worker (8/35) 
+  Generating static pages using 1 worker (17/35) 
+  Generating static pages using 1 worker (26/35) 
+✓ Generating static pages using 1 worker (35/35) in 239ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /account-suspended
+├ ƒ /api/cases/[id]/evidence
+├ ƒ /api/companies/[id]/verification
+├ ƒ /api/documents
+├ ƒ /api/documents/[id]
+├ ƒ /api/files/[kind]/[id]
+├ ƒ /api/notifications
+├ ƒ /app
+├ ƒ /app/admin/appeals
+├ ƒ /app/admin/audit
+├ ƒ /app/admin/cases
+├ ƒ /app/admin/cases/[id]
+├ ƒ /app/admin/companies
+├ ƒ /app/admin/documents
+├ ƒ /app/admin/documents/[id]
+├ ƒ /app/admin/registry
+├ ƒ /app/admin/users
+├ ƒ /app/company
+├ ƒ /app/company/confirmations
+├ ƒ /app/company/confirmations/[id]
+├ ƒ /app/company/members
+├ ƒ /app/company/references
+├ ƒ /app/company/reports
+├ ƒ /app/compensation
+├ ƒ /app/hr/company
+├ ƒ /app/hr/verifications
+├ ƒ /app/notifications
+├ ƒ /app/offers
+├ ƒ /app/offers/[id]
+├ ƒ /app/reports
+├ ƒ /app/reports/[id]
+├ ƒ /app/reports/new
+├ ƒ /app/settings
+├ ƒ /app/sharing
+├ ƒ /auth/confirm
+├ ƒ /forgot-password
+├ ƒ /login
+├ ƒ /registry
+├ ƒ /registry/[caseNumber]
+├ ƒ /reset-password
+├ ƒ /signup
+├ ƒ /verify
+└ ƒ /verify/[code]
+
+
+ƒ Proxy (Middleware)
+
+ƒ  (Dynamic)  server-rendered on demand
+

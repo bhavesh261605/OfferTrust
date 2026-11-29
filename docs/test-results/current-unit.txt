@@ -1,0 +1,43 @@
+
+> offertrust@1.0.0 test:coverage
+> vitest run --project unit --coverage
+
+
+ RUN  v3.2.7 C:/Users/acer/Documents/Codex/2026-11-29/c/work/offertrust
+      Coverage enabled with v8
+
+ ✓ |unit| tests/unit/text-fingerprint.test.ts (9 tests) 15ms
+ ✓ |unit| tests/unit/files-and-hashing.test.ts (12 tests) 51ms
+ ✓ |unit| tests/unit/domain-models.test.ts (11 tests) 19ms
+ ✓ |unit| tests/unit/risk-engine.test.ts (18 tests) 146ms
+ ✓ |unit| tests/unit/proxy.test.ts (3 tests) 30ms
+ ✓ |unit| tests/unit/configuration.test.ts (4 tests) 46ms
+stderr | tests/unit/validation-and-errors.test.ts > error mapping > passes through user-safe database messages and hides internal ones
+Unexpected database error { code: 'XX000' }
+
+stderr | tests/unit/validation-and-errors.test.ts > error mapping > converts validation failures into field errors
+Unhandled action error Error
+
+ ✓ |unit| tests/unit/validation-and-errors.test.ts (11 tests) 371ms
+ ✓ |unit| tests/unit/upload-boundaries.test.ts (4 tests) 68ms
+ ✓ |unit| tests/unit/extraction.test.ts (25 tests) 2831ms
+   ✓ OCR providers (real extraction on demo documents) > runs Tesseract OCR on an image offer letter  2496ms
+ ✓ |unit| tests/components/components.test.tsx (11 tests) 2425ms
+   ✓ SignInForm > validates input client-side before calling the server  345ms
+   ✓ SignInForm > shows the server error in an alert  550ms
+   ✓ ConsentResponseForm > approves only the fields the candidate keeps selected  424ms
+   ✓ ConsentResponseForm > requires at least one field and allows declining  540ms
+
+ Test Files  10 passed (10)
+      Tests  108 passed (108)
+   Start at  16:11:34
+   Duration  15.84s (transform 2.44s, setup 10.09s, collect 12.27s, tests 6.00s, environment 4.88s, prepare 6.99s)
+
+ % Coverage report from v8
+
+=============================== Coverage summary ===============================
+Statements   : 90.14% ( 1326/1471 )
+Branches     : 84.94% ( 378/445 )
+Functions    : 89.24% ( 83/93 )
+Lines        : 90.14% ( 1326/1471 )
+================================================================================

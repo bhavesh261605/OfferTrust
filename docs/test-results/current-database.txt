@@ -1,0 +1,13 @@
+
+ RUN  v3.2.7 C:/Users/acer/Documents/Codex/2026-11-29/c/work/offertrust
+
+ ✓ |db| tests/db/fraud.test.ts (12 tests) 445ms
+ ✓ |db| tests/db/documents.test.ts (13 tests) 379ms
+ ✓ |db| tests/db/access-control.test.ts (19 tests) 429ms
+ ✓ |db| tests/db/consent.test.ts (10 tests) 296ms
+
+ Test Files  4 passed (4)
+      Tests  54 passed (54)
+   Start at  16:06:26
+   Duration  3.39s (transform 143ms, setup 0ms, collect 237ms, tests 1.55s, environment 0ms, prepare 180ms)
+

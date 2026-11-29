@@ -1,0 +1,41 @@
+
+> offertrust@1.0.0 test:public
+> playwright test --project=public --project=mobile-public
+
+[WebServer] (node:24116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:20380) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 24 tests using 1 worker
+
+(node:11880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [public] › tests\e2e\demo.spec.ts:4:1 › demo analyses risks and enforces simulated consent choices @public (3.3s)
+  ok  2 [public] › tests\e2e\demo.spec.ts:31:1 › anonymous protected pages redirect with security headers @public (74ms)
+  ok  3 [public] › tests\e2e\public.spec.ts:15:5 › public pages @public › / renders and has no WCAG 2.2 AA violations @public (1.6s)
+  ok  4 [public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /login renders and has no WCAG 2.2 AA violations @public (1.6s)
+  ok  5 [public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /signup renders and has no WCAG 2.2 AA violations @public (1.9s)
+  ok  6 [public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /forgot-password renders and has no WCAG 2.2 AA violations @public (1.7s)
+  ok  7 [public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /verify renders and has no WCAG 2.2 AA violations @public (1.5s)
+  ok  8 [public] › tests\e2e\public.spec.ts:23:3 › public pages @public › skip link moves keyboard focus to the main content @public (678ms)
+  ok  9 [public] › tests\e2e\public.spec.ts:32:3 › public pages @public › sign-up form reports validation errors accessibly @public (752ms)
+  ok 10 [public] › tests\e2e\public.spec.ts:42:3 › public pages @public › security headers and a nonce-based CSP are sent @public (50ms)
+  ok 11 [public] › tests\e2e\public.spec.ts:52:3 › public pages @public › unauthenticated API access is rejected @public (163ms)
+  ok 12 [public] › tests\e2e\public.spec.ts:59:3 › public pages @public › confirmation lookup form validates the code format @public (581ms)
+(node:7048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 13 [mobile-public] › tests\e2e\demo.spec.ts:4:1 › demo analyses risks and enforces simulated consent choices @public (2.1s)
+  ok 14 [mobile-public] › tests\e2e\demo.spec.ts:31:1 › anonymous protected pages redirect with security headers @public (69ms)
+  ok 15 [mobile-public] › tests\e2e\public.spec.ts:15:5 › public pages @public › / renders and has no WCAG 2.2 AA violations @public (1.5s)
+  ok 16 [mobile-public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /login renders and has no WCAG 2.2 AA violations @public (1.5s)
+  ok 17 [mobile-public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /signup renders and has no WCAG 2.2 AA violations @public (1.5s)
+  ok 18 [mobile-public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /forgot-password renders and has no WCAG 2.2 AA violations @public (1.4s)
+  ok 19 [mobile-public] › tests\e2e\public.spec.ts:15:5 › public pages @public › /verify renders and has no WCAG 2.2 AA violations @public (1.4s)
+  ok 20 [mobile-public] › tests\e2e\public.spec.ts:23:3 › public pages @public › skip link moves keyboard focus to the main content @public (839ms)
+  ok 21 [mobile-public] › tests\e2e\public.spec.ts:32:3 › public pages @public › sign-up form reports validation errors accessibly @public (925ms)
+  ok 22 [mobile-public] › tests\e2e\public.spec.ts:42:3 › public pages @public › security headers and a nonce-based CSP are sent @public (74ms)
+  ok 23 [mobile-public] › tests\e2e\public.spec.ts:52:3 › public pages @public › unauthenticated API access is rejected @public (51ms)
+  ok 24 [mobile-public] › tests\e2e\public.spec.ts:59:3 › public pages @public › confirmation lookup form validates the code format @public (816ms)
+
+  24 passed (33.4s)

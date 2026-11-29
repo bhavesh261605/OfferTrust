@@ -1,0 +1,32 @@
+
+ RUN  v3.2.7 /home/claude/offertrust
+      Coverage enabled with v8
+
+ ✓ |unit| tests/unit/extraction.test.ts (25 tests) 1402ms
+   ✓ OCR providers (real extraction on demo documents) > runs Tesseract OCR on an image offer letter  1288ms
+stderr | tests/unit/validation-and-errors.test.ts > error mapping > passes through user-safe database messages and hides internal ones
+Unexpected database error { code: [32m'XX000'[39m }
+
+stderr | tests/unit/validation-and-errors.test.ts > error mapping > converts validation failures into field errors
+Unhandled action error Error
+
+ ✓ |unit| tests/unit/validation-and-errors.test.ts (11 tests) 133ms
+ ✓ |unit| tests/unit/risk-engine.test.ts (18 tests) 26ms
+ ✓ |unit| tests/unit/files-and-hashing.test.ts (12 tests) 15ms
+ ✓ |unit| tests/unit/text-fingerprint.test.ts (9 tests) 14ms
+ ✓ |unit| tests/unit/domain-models.test.ts (11 tests) 6ms
+ ✓ |unit| tests/components/components.test.tsx (11 tests) 829ms
+
+ Test Files  7 passed (7)
+      Tests  97 passed (97)
+   Start at  14:54:13
+   Duration  6.46s (transform 506ms, setup 333ms, collect 1.19s, tests 2.42s, environment 466ms, prepare 529ms)
+
+ % Coverage report from v8
+
+=============================== Coverage summary ===============================
+Statements   : 92.41% ( 1316/1424 )
+Branches     : 85.15% ( 373/438 )
+Functions    : 90.1% ( 82/91 )
+Lines        : 92.41% ( 1316/1424 )
+================================================================================
